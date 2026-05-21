@@ -1,0 +1,20 @@
+{
+  "service_name": "lyj-req-collector",
+  "version": "1.1.0",
+  "response_type": "sync",
+  "slo_level": "L2",
+  "requires": {
+    "env": [],
+    "mcp": []
+  },
+  "endpoints": {
+    "primary": "saveOrder",
+    "health": null,
+    "dependencies": ["queryWoSystem"]
+  },
+  "metadata": {
+    "category": "需求管理",
+    "target_user": "业务方",
+    "description": "引导业务方完成需求的结构化采集与价值信息预收集，生成用户故事并写入需求管理工具"
+  }
+}
